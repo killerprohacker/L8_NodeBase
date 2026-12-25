@@ -1,0 +1,21 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --ext js index.js development",
+    "build": "nodemon --ext js index.js production",
+    "deploy": "nodemon --ext js index.js domain",
+    "test": "node --test",
+    "users": "node use.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "nodemon": "^3.1.14"
+  }
+}
